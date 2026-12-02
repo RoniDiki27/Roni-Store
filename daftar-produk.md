@@ -10,6 +10,7 @@ terjangkau dan pelayanan terpercaya.
 - Akun Game
 - Akun Premium
 - Akun Digital
+- Akun Bot Whatsapp
 
 ## Layanan
 
